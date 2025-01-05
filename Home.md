@@ -1,5 +1,3 @@
-# Salone Bazaar Wiki
-
 Welcome to the **Salone Bazaar** GitHub Wiki! This platform serves as the go-to resource for understanding the vision, features, and implementation of our localized e-commerce platform designed to empower Sierra Leone’s small businesses, artisans, and farmers. Our mission is to connect sellers and buyers through a trustworthy, mobile-friendly, and accessible marketplace tailored to local needs.
 
 ---
