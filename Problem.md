@@ -1,5 +1,3 @@
-# Problem Statement
-
 ## **The Problem We’re Solving**
 Small businesses, artisans, and farmers in Sierra Leone face significant challenges accessing broader markets due to:
 
