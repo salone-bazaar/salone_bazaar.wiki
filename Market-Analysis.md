@@ -1,0 +1,84 @@
+# Market Analysis
+
+## Target Market
+
+### 1. Small Business Owners and Artisans
+
+* **Who They Are:** Individuals selling products such as clothing, handmade goods, farm produce, and electronics.
+* **Why They Need the Platform:**
+    * Access to broader customer base.
+    * Reduced dependence on physical marketplaces.
+    * Tools to grow and manage their businesses effectively.
+
+### 2. Urban and Rural Buyers
+
+* **Who They Are:** Consumers looking for quality and affordable products.
+* **Challenges They Face:**
+    * High transportation costs to access markets.
+    * Limited variety and availability of products locally.
+    * Trust issues with existing informal marketplaces. 
+
+### 3. Tech-Savvy Youth
+
+* **Who They Are:** Younger demographics comfortable with mobile apps and online payments.
+* **Why They Matter:**
+    * Early adopters who drive usage and spread awareness.
+    * Key contributors to social media promotions and referrals.
+
+## Market Size
+
+* **Population of Sierra Leone:** Approximately 8 million.
+* **Smartphone Penetration:** 25-30% and growing.
+* **Mobile Money Adoption:** Around 45-50%, facilitating digital transactions.
+* **Potential Sellers:** 1.5 million small businesses and micro-entrepreneurs.
+* **Potential Buyers:** Includes urban households, rural communities, and youth demographics.
+
+## Competition
+
+### Key Competitors
+
+#### 1. Informal Markets
+
+* **Dominance:** Traditional physical markets remain the primary option.
+* **Weaknesses:**
+    * Lack of trust and transparency.
+    * Limited variety and convenience.
+
+#### 2. Foreign E-Commerce Platforms (e.g., Jumia)
+
+* **Strengths:**
+    * Well-known brand in West Africa.
+* **Weaknesses:**
+    * Lack of localization (e.g., limited mobile money integration).
+    * High delivery costs and limited coverage in rural areas.
+
+#### 3. Local Initiatives
+
+* **Examples:** Small online platforms and Facebook marketplaces.
+* **Weaknesses:**
+    * Poor scalability.
+    * Lack of secure payment options.
+
+### Competitive Matrix
+
+| Feature | Informal Markets | Jumia | Salone Bazaar |
+|---|---|---|---|
+| Trust & Verification | Low | Medium | High |
+| Mobile Money Payments | No | Limited | Yes |
+| Offline Functionality | N/A | No | Yes |
+| Localized Logistics | No | Limited | Yes (Hubs) |
+| Seller Support | Limited | Moderate | High |
+
+## Differentiation and Unique Value Proposition
+
+### What Sets Us Apart
+
+1. **Localized Focus:**
+    * Tailored for Sierra Leone’s market, addressing local challenges.
+    * Inclusion of mobile money and offline functionality for broader accessibility.
+2. **Trust and Security:**
+    * Verified sellers and an escrow payment system to ensure safe transactions.
+3. **Affordable Logistics:**
+    * Pickup hubs to reduce delivery costs and improve access.
+4. **Community-Centric Approach:**
+    * Focus on empowering local businesses and fostering trust through reviews and forums.
