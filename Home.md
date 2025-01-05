@@ -23,8 +23,8 @@ To become Sierra Leone’s most trusted and widely used e-commerce platform, emp
 ---
 
 ## **Quick Links**
-- [Problem Statement](./Problem-Statement)
-- [Solution Overview](./Solution-Overview)
+- [Problem](./Problem)
+- [Solution](./Solution)
 - [Features and Technologies](./Features-and-Technologies.md)
 - [Business Model](./Business-Model)
 - [Market Analysis](./Market-Analysis.md)
