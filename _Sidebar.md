@@ -2,8 +2,8 @@
 
 **Getting Started**
 
-* [Problem](./Problem-Statement.md)
-* [Solution](./Solution-Overview.md)
+* [Problem](./Problem.md)
+* [Solution](./Solution.md)
 
 **Our Approach**
 
