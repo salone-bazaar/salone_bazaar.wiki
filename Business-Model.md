@@ -1,5 +1,3 @@
-# Business Model
-
 ## **Revenue Streams**
 Salone Bazaar generates revenue through diverse, scalable streams to sustain operations and drive growth:
 
