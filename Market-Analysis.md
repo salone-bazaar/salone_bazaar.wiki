@@ -1,5 +1,3 @@
-# Market Analysis
-
 ## Target Market
 
 ### 1. Small Business Owners and Artisans
