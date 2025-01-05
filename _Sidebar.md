@@ -2,7 +2,7 @@
 
 **Getting Started**
 
-* [Problem](./Problem.md)
+* [Problem](./Problem)
 * [Solution](./Solution.md)
 
 **Our Approach**
