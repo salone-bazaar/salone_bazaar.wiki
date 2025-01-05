@@ -1,5 +1,3 @@
-# Features and Technology
-
 ## **Core Features**
 
 ### 1. **Mobile-First Platform**
