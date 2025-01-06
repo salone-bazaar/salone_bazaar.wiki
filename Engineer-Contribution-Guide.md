@@ -30,6 +30,7 @@ git clone https://github.com/osmanbah441/salone_bazaar_backend.git
 ```
 
 ### 2. Set Up Your Development Environment
+Ask the project maintainer for the `.env` file containing sensitive configuration (Firebase credentials, API keys, etc.) and place it in the appropriate directories.
 
 #### Frontend Setup
 1. Navigate to the `salone_bazaar` directory.
@@ -55,8 +56,6 @@ git clone https://github.com/osmanbah441/salone_bazaar_backend.git
    firebase emulators:start
    ```
 
----
-
 ## Contribution Workflow
 
 ### 1. Select an Issue
@@ -69,7 +68,7 @@ git checkout -b feature/your-feature-name
 ```
 
 ### 3. Make Changes
-Implement your feature or fix the issue. Ensure your code adheres to the project's coding standards and guidelines.
+Implement your feature or fix the issue. Ensure your code adheres to the project's [Style Guide](https://github.com/SaloneBazaar/wiki/style-guide).
 
 ### 4. Test Your Changes
 - Test the **frontend** using Flutter’s built-in testing tools.
@@ -90,15 +89,15 @@ Go to the repository on GitHub and create a pull request (PR). Ensure you:
 - Clearly describe the changes made.
 - Link the issue being resolved.
 - Request a review from the maintainers.
+- A maintainer or reviewer will review your pull request.
+- Be responsive to feedback and make necessary changes.
+- Once approved, your changes will be merged into `main`.
 
----
+## Coding Standards
+- Follow the project’s [Style Guide](https://github.com/SaloneBazaar/wiki/style-guide).
+- Write clean, modular, and reusable code.
+- Add comments to explain complex logic.
 
-## Code Standards
-- Follow the naming conventions outlined in the project's documentation.
-- Write clean, readable, and well-documented code.
-- Ensure that all changes are tested thoroughly before submitting a PR.
-
----
 
 ## Testing
 
@@ -113,12 +112,8 @@ Go to the repository on GitHub and create a pull request (PR). Ensure you:
 firebase emulators:start
 ```
 
----
-
 ## Need Help?
 If you have questions or run into issues, feel free to:
 - Open a **discussion** in the repository.
-
----
 
 We appreciate your contributions and look forward to building something amazing together!
