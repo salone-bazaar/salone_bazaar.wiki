@@ -68,7 +68,7 @@ git checkout -b feature/your-feature-name
 ```
 
 ### 3. Make Changes
-Implement your feature or fix the issue. Ensure your code adheres to the project's [Style Guide](https://github.com/SaloneBazaar/wiki/style-guide).
+Implement your feature or fix the issue. Ensure your code adheres to the project's [Style Guide](https://github.com/osmanbah441/wiki/Style-Guide).
 
 ### 4. Test Your Changes
 - Test the **frontend** using Flutter’s built-in testing tools.
@@ -94,7 +94,7 @@ Go to the repository on GitHub and create a pull request (PR). Ensure you:
 - Once approved, your changes will be merged into `main`.
 
 ## Coding Standards
-- Follow the project’s [Style Guide](https://github.com/SaloneBazaar/wiki/style-guide).
+- Follow the project’s [Style Guide](https://github.com/osmanbah441/wiki/Style-Guide).
 - Write clean, modular, and reusable code.
 - Add comments to explain complex logic.
 
