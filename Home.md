@@ -18,17 +18,4 @@ Our mission is to revolutionize the way Sierra Leoneans engage in commerce by pr
 ## **Vision**
 To become Sierra Leone’s most trusted and widely used e-commerce platform, empowering small businesses and improving the quality of life for consumers.
 
----
-
-## **Quick Links**
-- [Problem](./Problem)
-- [Solution](./Solution)
-- [Features and Technologies](./Features-and-Technologies.md)
-- [Business Model](./Business-Model)
-- [Market Analysis](./Market-Analysis.md)
-- [Implementation Plan](./Implementation-Plan.md)
-- [Monitoring and Evaluation](./Monitoring-and-Evaluation.md)
-- [FAQs and User Resources](./FAQs-and-User-Resources.md)
-- [Contributing](./Contributing.md)
-
 Feel free to explore the pages to learn more about Salone Bazaar, its development journey, and how you can contribute or get involved. Together, we can build a platform that transforms local commerce in Sierra Leone!
