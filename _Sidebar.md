@@ -16,6 +16,6 @@
 * [FAQs and User Resources](./FAQs-and-User-Resources)
 
 ## Contribute
-* [Contributing](./Contributing)
+* [Contribution Guide](./Contribution-Guide)
 * [Engineer Contribution Guide](./Engineer-Contribution-Guide)
 * [Style Guide](./Style-Guide)
