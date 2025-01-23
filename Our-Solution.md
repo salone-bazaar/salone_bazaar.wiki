@@ -22,6 +22,8 @@ Our solution directly addresses the issues of accessibility, trust, and cost eff
   - Builds trust through verified sellers and escrow-secured payments.
 
 ## **Why It’s Unique**
+I want to help the informal sector because it plays a crucial role in the economy, especially in places like Sierra Leone, where many people depend on small businesses for their livelihoods. By supporting these businesses, we can drive economic growth, improve access to markets, and create more opportunities for entrepreneurs. Helping the informal sector thrive can lead to positive change in communities, reduce poverty, and enhance overall stability and prosperity.
+
 Unlike informal markets and non-localized e-commerce platforms, Salone Bazaar provides:
 - A **localized focus** with features tailored to Sierra Leone’s unique needs.
 - Integration of **mobile money payment systems** (e.g., Orange Money, Afrimoney).
