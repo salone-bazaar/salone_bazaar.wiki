@@ -1,11 +1,5 @@
 ## **The Problem We’re Solving**
-Small businesses, artisans, and farmers in Sierra Leone face significant challenges accessing broader markets due to:
-
-- **Geographical Barriers:** Limited infrastructure makes it difficult for sellers in remote areas to reach urban buyers.
-- **Lack of Online Presence:** Approximately 70% of small businesses lack an online platform to showcase their products.
-- **Inefficient Traditional Marketplaces:** Buyers often endure high transportation costs (15-20% of income) and long travel times to find quality products.
-
-These challenges hinder economic growth, limit opportunities for sellers, and inconvenience buyers, particularly in rural areas.
+Small businesses, artisans, and service providers in Sierra Leone face big challenges in connecting with customers. Poor infrastructure makes it hard for sellers in remote areas to reach urban buyers. Many small businesses—like market stalls selling clothes, shoes, or electronics, informal second-hand goods sellers, and small kiosks—don’t have online platforms to promote their products. The same goes for personal and domestic services, such as tailoring, hairdressing, babysitting, and house cleaning. Traditional marketplaces are also inefficient, with buyers spending too much on transportation and wasting time looking for quality goods or services. These challenges limit opportunities for sellers, inconvenience buyers, and slow down economic growth, especially in rural areas.
 
 ## **Impact of the Problem**
 - **For Sellers:**
