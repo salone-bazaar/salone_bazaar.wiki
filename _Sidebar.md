@@ -1,7 +1,7 @@
 # Sidebar
 ## Getting Started
 * [Problem](./Problem)
-* [Solution](./Solution)
+* [Our Solution](./Our-Solution)
 
 ## Our Approach
 * [Features and Technologies](./Features-and-Technologies)
