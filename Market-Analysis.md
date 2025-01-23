@@ -32,6 +32,7 @@
 * **Potential Buyers:** Includes urban households, rural communities, and youth demographics.
 
 ## Competition
+Informal businesses would choose Salone Bazaar over existing alternatives because it is specifically designed to meet their unique needs. Unlike other platforms that may not be mobile-friendly or accessible in rural areas, Salone Bazaar is optimized for local use, making it easy for small businesses to showcase their products to a larger customer base without needing a physical store or complex technology. Additionally, it offers a trusted and familiar environment tailored to Sierra Leone's market, where users can engage in transactions with ease, reducing reliance on inefficient traditional marketplaces and costly transportation.
 
 ### Key Competitors
 
