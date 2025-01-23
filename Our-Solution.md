@@ -1,5 +1,4 @@
-# Our Solution
-Salone Bazaar is a localized e-commerce platform designed to address the challenges faced by small businesses and buyers in Sierra Leone. Our platform connects sellers and buyers through a trusted, mobile-friendly, and accessible marketplace tailored to local needs.
+Salone Bazaar improves the productivity and income of small businesses in Sierra Leone by providing a trusted and mobile-friendly e-commerce platform. Sellers can showcase their products and services to a wider audience without the need for expensive physical storefronts or inefficient traditional marketplaces. This increased visibility allows them to reach more customers, boosting sales and income. Additionally, the platform simplifies operations by offering an easy-to-use interface where sellers can manage their listings, prices, and customer interactions, saving time and effort compared to traditional methods.
 
 ## **Key Features of the Solution**
 1. **Verified Sellers:** Building trust by ensuring sellers meet quality and authenticity standards.
