@@ -1,3 +1,5 @@
+Salone Bazaar’s development follows five phases: research to understand market needs and form partnerships, building a mobile-friendly app with key features, beta testing for feedback, launching with marketing and support, and scaling by expanding hubs and adding features. This approach ensures the platform meets local needs and grows effectively.
+
 ## **Phase 1: Research and Planning**
 
 ### 1. **Market Research**
