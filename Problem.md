@@ -18,6 +18,8 @@ Small businesses, artisans, and service providers in Sierra Leone face big chall
 - **Limited trust:** Informal markets are plagued by fraud and lack quality assurance mechanisms.
 
 ## **Why Solving This Matters**
+I am Osman Bah, the founder of Salone Bazaar. I conceived the idea for this online marketplace while returning home at Lumley. I witnessed the police chasing market women away from the streets, as street vending is discouraged in Sierra Leone. This experience deeply concerned me. I realized that these women needed a viable alternative to earn a living, especially in a challenging economic climate. Salone Bazaar was born from this realization – a platform that empowers local businesses, particularly women, to thrive by providing a secure and accessible online marketplace.
+
 The problem limits economic opportunities for small businesses and artisans while burdening buyers with inefficiencies. Addressing these challenges will:
 
 - Boost local businesses by providing access to a larger customer base.
