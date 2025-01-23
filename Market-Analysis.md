@@ -81,3 +81,7 @@ Informal businesses would choose Salone Bazaar over existing alternatives becaus
     * Pickup hubs to reduce delivery costs and improve access.
 4. **Community-Centric Approach:**
     * Focus on empowering local businesses and fostering trust through reviews and forums.
+
+### What challenges do you foresee in scaling to serve more businesses in the informal sector?
+
+Scaling to serve more businesses in the informal sector comes with several challenges. Many business owners may lack digital literacy, requiring training and support to use the platform effectively. Limited access to smartphones or reliable internet, especially in rural areas, could hinder adoption. Building trust with users unfamiliar with digital platforms or skeptical about online payments is another hurdle. Additionally, expanding logistics to cover more regions with poor infrastructure can be costly and complex, while ensuring seamless mobile money integration and managing disputes or transaction delays adds another layer of difficulty. Overcoming these challenges will require strong community engagement and strategic partnerships.
